@@ -30,7 +30,7 @@ ht-degree: 0%
 
 # Présentation de la série sur l’accessibilité
 
-Découvrez comment rendre les fichiers de PDF accessibles. Les Tutorials de la série vont des notions de base du balisage à l’utilisation des formulaires. Cette série est désormais disponible au [format de cours](https://experienceleague.adobe.com/en/courses/acr-pdf-accessibility-essentials) sur Experience League.
+Découvrez comment rendre les fichiers de PDF accessibles. Les Tutorials de la série vont des notions de base du balisage à l’utilisation des formulaires. Cette série est désormais disponible au [format de cours](https://experienceleague.adobe.com/fr/courses/acr-pdf-accessibility-essentials) sur Experience League.
 
 ## Nouveautés
 
