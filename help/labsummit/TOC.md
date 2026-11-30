@@ -11,17 +11,15 @@ feature-set: Document Cloud
 role: User
 source-git-commit: 5b02a6316890f5b322fba3f693ce1cbe322dc669
 workflow-type: tm+mt
-source-wordcount: '49'
+source-wordcount: '52'
 ht-degree: 0%
-
 ---
-
 
 # Libérez les expériences digitales avec Adobe Document Cloud {#lab719}
 
-+ [Présentation du laboratoire](overview.md)
-+ Libérez des expériences numériques avec Adobe Document Cloud {#gsd}
-   + [Libérez les expériences digitales avec Adobe Document Cloud](gsd.md)
-   + [Ex.1 : numériser n&#39;importe quel formulaire](scan.md)
-   + [Ex.2 : remplir et signer n’importe quel formulaire](fillsign.md)
-   + [Ex.3 : partage de fichiers de PDF et révision en ligne](review.md)
++ [Présentation du Lab](overview.md)
++ Libérez les expériences digitales avec Adobe Document Cloud {#gsd}
+  + [Libérez les expériences digitales avec Adobe Document Cloud](gsd.md)
+  + [Ex.1 : numériser n&#39;importe quel formulaire](scan.md)
+  + [Ex.2 : remplir et signer n’importe quel formulaire](fillsign.md)
+  + [Ex.3 : partage de fichiers de PDF et révision en ligne](review.md)

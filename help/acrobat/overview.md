@@ -26,11 +26,9 @@ topic_v2:
     internal-label: Security
 source-git-commit: 16e9e75c155262868c06ed67573c26b6cd3e30e1
 workflow-type: tm+mt
-source-wordcount: 901
-ht-degree: 1%
-
+source-wordcount: '901'
+ht-degree: 3%
 ---
-
 # Tutoriels Acrobat
 
 Adobe Acrobat, une solution Adobe Document Cloud, permet de maintenir l’activité en convertissant, modifiant, partageant et signant des mots de PDF. Vous trouverez ici un large éventail d’expériences d’apprentissage conçues pour mettre rapidement à jour les connaissances des utilisateurs débutants et expérimentés sur Adobe Acrobat.
@@ -157,7 +155,7 @@ Adobe Acrobat, une solution Adobe Document Cloud, permet de maintenir l’activi
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="https://experienceleague.adobe.com/fr/docs/document-cloud-learn/acrobat-learning/analyzer/analyzer-overview" target="_self" rel="referrer" title="Prise en main">Analyser dans Acrobat Studio</a>
                     </p>
-                    <p class="is-size-6">Découvrez comment Analyzer vous aide à extraire des données structurées et citées de grands volumes de documents dans Acrobat Studio</p>
+                    <p class="is-size-6">Découvrez comment Analyzer dans Acrobat Studio vous aide à extraire des données structurées et citées à partir de grands volumes de documents.</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/fr/docs/document-cloud-learn/acrobat-learning/analyzer/analyzer-overview" target="_self" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">Explorer</span>
