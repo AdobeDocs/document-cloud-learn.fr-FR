@@ -19,6 +19,6 @@ La première étape pour commencer à travailler n’importe où consiste à obt
 
 ## Conseil #1 - Obtenez vos outils (2:59)
 
->[!VIDEO](https://video.tv.adobe.com/v/34290?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509631?captions=fre_fr&quality=12&learn=on&hidetitle=true)
 
 [Accéder au #2 Conseil - Collaborer sur des documents](collaborate-on-documents.md)

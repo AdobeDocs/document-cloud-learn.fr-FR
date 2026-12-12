@@ -17,4 +17,4 @@ ht-degree: 0%
 
 Découvrez comment obtenir et utiliser les outils d’Acrobat et de ses applications mobiles d’accompagnement pour travailler où que vous soyez.
 
->[!VIDEO](https://video.tv.adobe.com/v/34200?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509685?captions=fre_fr&quality=12&learn=on&hidetitle=true)

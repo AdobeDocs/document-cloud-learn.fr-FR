@@ -30,7 +30,7 @@ ht-degree: 0%
 
 Utilisez les signatures électroniques et les conférences Web ensemble pour réduire le temps nécessaire pour demander et obtenir des mandats de la part des juges.
 
->[!VIDEO](https://video.tv.adobe.com/v/33813?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509541?captions=fre_fr&quality=12&learn=on&hidetitle=true)
 
 Sélectionnez pour télécharger ou ouvrir une recette de PDF étape par étape pour la demande de mandat à distance.
 

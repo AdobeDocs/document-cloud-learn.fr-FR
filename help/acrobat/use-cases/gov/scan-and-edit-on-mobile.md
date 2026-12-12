@@ -20,4 +20,4 @@ Découvrez comment travailler avec les applications mobiles Adobe Scan et Acroba
 
 ## Conseil #5 - Numérisation et modification sur mobile (1:43)
 
->[!VIDEO](https://video.tv.adobe.com/v/34511?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509486?captions=fre_fr&quality=12&learn=on&hidetitle=true)
