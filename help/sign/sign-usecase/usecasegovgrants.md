@@ -16,7 +16,7 @@ ht-degree: 0%
 
 Aidez rapidement les entreprises en leur fournissant un accès libre-service aux formulaires de demande de subvention, de prêt et de report d&#39;impôt. Découvrez comment créer un formulaire web en ligne qui peut être rempli, signé **et** sans impression ni envoi postal.
 
->[!VIDEO](https://video.tv.adobe.com/v/33810?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509586?captions=fre_fr&quality=12&learn=on&hidetitle=true)
 
 Sélectionnez pour télécharger ou ouvrir une recette de PDF étape par étape pour les subventions et les prêts aux entreprises.
 

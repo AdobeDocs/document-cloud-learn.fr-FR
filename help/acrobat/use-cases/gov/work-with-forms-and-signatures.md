@@ -19,6 +19,6 @@ ht-degree: 7%
 
 ## Conseil #4 : utilisation de formulaires et de signatures (7:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34512?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509605?captions=fre_fr&quality=12&learn=on&hidetitle=true)
 
 [Accéder à l’#5 Conseil : numérisation et modification sur mobile](scan-and-edit-on-mobile.md)

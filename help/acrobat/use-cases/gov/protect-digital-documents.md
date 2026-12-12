@@ -19,6 +19,6 @@ ht-degree: 10%
 
 ## Conseil #3 - Documents numériques Protect (1:23)
 
->[!VIDEO](https://video.tv.adobe.com/v/34510?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509523?captions=fre_fr&quality=12&learn=on&hidetitle=true)
 
 [Accéder à la #4 Conseil : utilisation de formulaires et de signatures](work-with-forms-and-signatures.md)

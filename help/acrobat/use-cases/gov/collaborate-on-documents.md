@@ -20,6 +20,6 @@ Créez des workflows simples et faciles pour collaborer sur des documents.
 
 ## Conseil #2 - Collaborer sur des documents (2:03)
 
->[!VIDEO](https://video.tv.adobe.com/v/34509?quality=12&learn=on&hidetitle=true)
+>[!VIDEO](https://video.tv.adobe.com/v/3509490?captions=fre_fr&quality=12&learn=on&hidetitle=true)
 
 [Accéder à la #3 Conseil - Protection des documents numériques](protect-digital-documents.md)
